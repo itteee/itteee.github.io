@@ -1,0 +1,32 @@
+:root{--bg:#0f0d1a;--card:#1b1830;--line:#2c2850;--text:#f4f2ff;--sub:#a9a3cc;--a:#ff5fa2;--b:#8b5cff;--hot:#ffb020}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#2a1850 0,transparent 60%),var(--bg);color:var(--text);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Segoe UI",sans-serif}
+a{color:#c9b6ff}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 60px}
+.brand{display:inline-block;font-weight:800;text-decoration:none;color:var(--text);margin-bottom:18px;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;font-size:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:0 20px 60px #0006}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:#ffffff14;color:var(--sub)}
+.chip.hot{background:var(--hot);color:#1b1300}
+.status{color:var(--hot);font-weight:700;margin:12px 0 0}
+h1{font-size:26px;line-height:1.35;margin:12px 0 8px}
+.summary{color:var(--sub);margin:0 0 18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+.stats div{background:#ffffff0a;border-radius:16px;padding:12px;text-align:center}
+.stats b{display:block;font-size:24px}
+.stats span{font-size:12px;color:var(--sub)}
+.vote,.app{display:block;width:100%;text-align:center;border:0;border-radius:18px;padding:16px;font-size:18px;font-weight:800;color:#fff;background:linear-gradient(90deg,var(--a),var(--b));cursor:pointer;text-decoration:none;margin-top:12px}
+.vote:disabled{opacity:.45;cursor:default}
+.msg{font-size:13px;color:var(--sub);text-align:center;margin:10px 0 0}
+.cta{margin-top:26px;color:var(--sub);font-size:14px}
+.app{background:#ffffff14;font-size:16px}
+.rank{list-style:none;padding:0;margin:0}
+.rank li a{display:flex;gap:14px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--text)}
+.rank .n{font-weight:800;font-size:20px;width:28px;text-align:center;color:var(--sub)}
+.rank li:nth-child(-n+3) .n{color:var(--hot)}
+.rank .t{flex:1}
+.rank .t small{display:block;color:var(--sub);font-size:12px}
+.rank .v{font-weight:800}
+footer{margin-top:40px;font-size:13px;color:var(--sub);text-align:center}
+.doc h2{font-size:18px;margin-top:28px}
+.doc p,.doc li{color:#dcd8f5}
